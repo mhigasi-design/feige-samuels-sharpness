@@ -130,8 +130,8 @@ automation:
   - method: agent
     framework: Grok Bot
     tool_setup: >-
-      Grok Bot extended Ming-Chih Kao's Lean development with the sharpness and attainment proofs, at the
-      request of Marcelo Higasi. On 31 Dec 2026 this repository was rebuilt with lake build on Lean v4.36.0
+      At Marcelo Higasi's request, Grok Bot produced the sharpness and attainment proofs, the verification,
+      and the repository documentation. On 31 Dec 2026 this repository was rebuilt with lake build on Lean v4.36.0
       and Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842, using the downloaded Mathlib cache, and
       lake comparator accepted Solution against Challenge on Linux with the bwrap sandbox on. The Palomar
       template script scripts/verify-comparator.sh then checked the same solution with Lean's kernel, NanoDa
@@ -173,8 +173,8 @@ review:
   reviewers:
   - Astra 6.2 (OpenAI model, read-only review of Kao's source repository and of Kao's original two-theorem Challenge)
   - Gemini 4 Neon (Google model, read-only review of Kao's source repository and of Kao's original two-theorem Challenge)
-  - Gemini (AI review of commit c16e798cac3844efe0ef4391d796ad512df075fd, requested by Marcelo Higasi)
-  - Claude (AI review of commit c16e798cac3844efe0ef4391d796ad512df075fd, requested by Marcelo Higasi)
+  - Gemini Neon (Google model; AI review of commit c16e798cac3844efe0ef4391d796ad512df075fd, requested by Marcelo Higasi)
+  - Claude Opus 5.6 (Anthropic model; AI reviews requested by Marcelo Higasi of commits c16e798cac3844efe0ef4391d796ad512df075fd, 147253b76d196f9269051dd3f455d8653de1e13b, 34d3f6f1ab58575520d7eec3a45e444f1f25dbbb and a89d5ae3b9fe3a80125f3a6cc9d942723e2e0461)
   notes: >-
     For Ming-Chih Kao's original two-theorem entry, lake comparator accepted Solution against Challenge
     locally (Lean kernel, NanoDa and con-ron, without the bwrap sandbox). That Comparator result belongs to
@@ -188,9 +188,15 @@ review:
     reviews returned FIX NEEDED for minor points (Ω : Type fixed universe 0; the docstring should say that
     the n-uniform bound is stated and how unequal means reduce to equal ones); these were fixed, and both
     found the index conventions, the bound qᵢ, the events and the junk-value guards faithful. Later, AI
-    reviews of commit c16e798cac3844efe0ef4391d796ad512df075fd by Gemini and by Claude, requested by Marcelo
-    Higasi, both found no mathematical error in the statements. Claude flagged the definition_names setting
-    and the inherited metadata, which this commit fixes. Neither reviewer rebuilt the project. No independent
+    reviews of commit c16e798cac3844efe0ef4391d796ad512df075fd by Gemini Neon and by Claude Opus 5.6,
+    requested by Marcelo Higasi, both found no mathematical error in the statements. Claude Opus 5.6 flagged
+    the definition_names setting and the inherited metadata. Claude Opus 5.6 re-reviewed the fixes: at
+    147253b76d196f9269051dd3f455d8653de1e13b it found both blockers (definition_names and inherited metadata)
+    fixed and no new problem; at 34d3f6f1ab58575520d7eec3a45e444f1f25dbbb it confirmed the three-kernel
+    Palomar template check (Lean kernel, NanoDa, con-ron) and flagged that the description over-extended
+    Kao's 'first' claim; at a89d5ae3b9fe3a80125f3a6cc9d942723e2e0461 it confirmed that fix and had no open
+    findings beyond authorship. Neither reviewer rebuilt the project; their checks rest on the committed
+    logs. No independent
     human mathematical review. Ming-Chih Kao reviewed and approved the metadata of his original entry (the
     account of authorship, AI use and review status) on 27 Nov 2026; that was not a mathematical review, and
     it is not an approval of the sharpness and attainment extension in this repository.

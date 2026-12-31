@@ -74,5 +74,6 @@ The underlying entry remains [koolkao/left-to-solve-palomar](https://github.com/
 at commit `d14852e`, project path `palomar/feige-general-delta`.
 
 The sharpness and attainment proofs were added later, with Grok Bot, on top of Ming-Chih Kao's
-development. Kao remains the author of that underlying formalisation. This later extension has not
+development. The extension was reviewed by Gemini Neon and Claude Opus 5.6 at Marcelo Higasi's request
+(see formalization.yaml). Kao remains the author of that underlying formalisation. This later extension has not
 been reviewed by Palomar, and Kao has not been recorded as approving it.
