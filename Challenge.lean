@@ -29,7 +29,8 @@ Both theorems follow Ling's proof. Feige's inequality reduces to the equal-means
 the constant `μ - 𝔼 Xᵢ ≥ 0` to each `Xᵢ` (which changes neither independence, nonnegativity nor
 `∑ Xᵢ - 𝔼[∑ Xᵢ]`) and dividing by `μ`. The bound uniform in `n` is the Open Problem Garden form, which is the
 `inf_{n ≥ 1} c_{n,δ} = min(δ/(1+δ), e⁻¹)` part of Ling's Corollary 1.3. The sharper fixed-`n`
-value and the attainment of both bounds are stated after the two lower bounds.
+value, and the sharpness and attainment of the Samuels bound and of the fixed-`n`
+Feige constant, are stated after the two lower bounds.
 
 The infima below range over sample spaces `Ω : Type` (universe 0). The matching lower bounds hold
 for `Ω` in any universe, and the extremal families are realised on a universe-0 space, so the
@@ -110,7 +111,9 @@ theorem samuels_qi_attained {n : ℕ} (m : Fin n → ℝ) (lam : ℝ)
                     (1 - m j / (lam - ∑ k ∈ univ.filter (· < i), m k)) := by
   sorry
 
-/-- The minimum in Theorem 1.1 is attained. -/
+/-- The minimum in Theorem 1.1 is attained. This holds for any nonnegative means
+with `∑ mᵢ < λ`. The value `minᵢ qᵢ` is the infimum of Theorem 1.1 only for
+ordered means (`Monotone m`), as in `samuels_sharp`. -/
 theorem samuels_min_attained {n : ℕ} (hn : 0 < n) (m : Fin n → ℝ) (lam : ℝ)
     (hm0 : ∀ i, 0 ≤ m i) (hlam : ∑ i, m i < lam) :
     ∃ (Ω : Type) (mΩ : MeasureSpace Ω),

@@ -11,11 +11,7 @@
     "FeigeSamuels.feige_finite_n_attained",
     "FeigeSamuels.feige_dimfree_sInf"
   ],
-  "definition_names": [
-    "FeigeSamuels.samuelsProbSet",
-    "FeigeSamuels.feigeProbSet",
-    "FeigeSamuels.feigeCSet"
-  ],
+  "definition_names": [],
   "permitted_axioms": [
     "propext",
     "Quot.sound",

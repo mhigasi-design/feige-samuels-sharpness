@@ -32,8 +32,8 @@ The Lean development was first published in [koolkao/feige-lean](https://github.
 
 Compared with [koolkao/left-to-solve-palomar](https://github.com/koolkao/left-to-solve-palomar) at commit `d14852e`, project path `palomar/feige-general-delta`:
 
-- New: `Feige/Samuels/Sharpness.lean` and `Feige/Samuels/FiniteN.lean` (the sharpness and attainment proofs), `VERIFICATION.md`, `verification/` (`lake-build.log`, `leanchecker.log`, `print-axioms.log`), `LICENSE`, `NOTICE`, `.gitignore`.
-- Changed: `Challenge.lean` and `Solution.lean` (new statements and their proofs), `Feige.lean` (imports the two new modules), `comparator.json` (the new theorem names, and definition names for the infimum sets), `README.md`, `formalization.yaml`.
+- New: `Feige/Samuels/Sharpness.lean` and `Feige/Samuels/FiniteN.lean` (the sharpness and attainment proofs), `VERIFICATION.md`, `verification/` (`lake-build.log`, `leanchecker.log`, `print-axioms.log`, `comparator.log`), `LICENSE`, `NOTICE`, `.gitignore`.
+- Changed: `Challenge.lean` and `Solution.lean` (new statements and their proofs), `Feige.lean` (imports the two new modules), `comparator.json` (the new theorem names; `definition_names` remains empty), `README.md`, `formalization.yaml`.
 - Unchanged: every other file under `Feige/`, including `Feige/Vendor/LeanPool/`, and `lakefile.toml`, `lean-toolchain`, and `lake-manifest.json`.
 
 Kao's port of the upstream `Feige/` tree into the module system is otherwise unchanged: `module` headers, public imports, public sections, and one explicit-argument fix in `Feige/Calculus/Prop51.lean`, marked `Port`. That sentence describes Kao's port, not the additions in this repository.
@@ -46,7 +46,7 @@ Kao's port of the upstream `Feige/` tree into the module system is otherwise unc
 - `Feige/Vendor/LeanPool/`: thirteen files vendored from [LeanPool/lean-pool](https://github.com/LeanPool/lean-pool)
   (`LeanPool/Feige/`, commit `9decab6341e6b0fd82bd7f9763a5dd7a9ce8778d`; Zhengqing Zhou and contributors,
   Apache-2.0, see the `LICENSE` in that folder and each file's header): the two-point mixture decomposition.
-- `VERIFICATION.md`, `verification/`: the recorded rebuild, leanchecker replay, and axiom output.
+- `VERIFICATION.md`, `verification/`: the recorded clean rebuild, Comparator run, leanchecker replay, and axiom output.
 - `comparator.json`, `formalization.yaml`: Palomar metadata.
 
 Lean `v4.36.0`, Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842` (the `v4.36.0` tag).
@@ -61,8 +61,9 @@ lake comparator --config comparator.json
 
 Comparator needs `bwrap` (Linux). The Palomar starter template's script is
 [scripts/verify-comparator.sh](https://github.com/PalomarRegistry/PalomarTemplate/blob/main/scripts/verify-comparator.sh);
-that script is not in this repository. The recorded rebuild, leanchecker replay, and axiom output are in
-`VERIFICATION.md` and `verification/`.
+that script is not in this repository. On 31 Dec 2026, `lake comparator --config comparator.json` accepted
+`Solution` against `Challenge` on Linux with the `bwrap` sandbox on. The recorded clean rebuild, Comparator
+run, leanchecker replay, and axiom output are in `VERIFICATION.md` and `verification/`.
 
 Licence: Apache-2.0 (the repository's root `LICENSE`), with the attributions in its `NOTICE`.
 

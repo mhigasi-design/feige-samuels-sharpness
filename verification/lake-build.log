@@ -1,4 +1,34 @@
-⚠ [5259/5777] Replayed Feige.Vendor.LeanPool.TwoPointMixture
+info: mathlib: remote URL changed
+  old: https://x-access-token:[REDACTED]@github.com/leanprover-community/mathlib4
+  new: https://github.com/leanprover-community/mathlib4
+info: plausible: remote URL changed
+  old: https://x-access-token:[REDACTED]@github.com/leanprover-community/plausible
+  new: https://github.com/leanprover-community/plausible
+info: LeanSearchClient: remote URL changed
+  old: https://x-access-token:[REDACTED]@github.com/leanprover-community/LeanSearchClient
+  new: https://github.com/leanprover-community/LeanSearchClient
+info: importGraph: remote URL changed
+  old: https://x-access-token:[REDACTED]@github.com/leanprover-community/import-graph
+  new: https://github.com/leanprover-community/import-graph
+info: proofwidgets: remote URL changed
+  old: https://x-access-token:[REDACTED]@github.com/leanprover-community/ProofWidgets4
+  new: https://github.com/leanprover-community/ProofWidgets4
+info: aesop: remote URL changed
+  old: https://x-access-token:[REDACTED]@github.com/leanprover-community/aesop
+  new: https://github.com/leanprover-community/aesop
+info: Qq: remote URL changed
+  old: https://x-access-token:[REDACTED]@github.com/leanprover-community/quote4
+  new: https://github.com/leanprover-community/quote4
+info: batteries: remote URL changed
+  old: https://x-access-token:[REDACTED]@github.com/leanprover-community/batteries
+  new: https://github.com/leanprover-community/batteries
+info: Cli: remote URL changed
+  old: https://x-access-token:[REDACTED]@github.com/leanprover/lean4-cli
+  new: https://github.com/leanprover/lean4-cli
+✔ [5799/5945] Built Feige.Vendor.LeanPool.TwoPointParameters (2.6s)
+✔ [6627/7189] Built Feige.Vendor.LeanPool.KernelAveraging (2.0s)
+✔ [6629/7189] Built Feige.Vendor.LeanPool.MarginalLaw (2.9s)
+⚠ [8033/8395] Built Feige.Vendor.LeanPool.TwoPointMixture (3.3s)
 warning: Feige/Vendor/LeanPool/TwoPointMixture.lean:100:30: `MeasureTheory.Measure.add_apply` has been deprecated: Use `add_apply` instead
 
 Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
@@ -35,7 +65,8 @@ Note: This linter can be disabled with `set_option linter.unusedTactic false`
 warning: Feige/Vendor/LeanPool/TwoPointMixture.lean:276:10: Unused tactic linter: `rw [eq_iff_iff]` does not change the goal.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [5381/5777] Replayed Feige.Vendor.LeanPool.MeasurableTwoPointKernel
+✔ [13317/13493] Built Feige.Vendor.LeanPool.BoolHighMeasure (1.4s)
+⚠ [15189/15613] Built Feige.Vendor.LeanPool.MeasurableTwoPointKernel (2.0s)
 warning: Feige/Vendor/LeanPool/MeasurableTwoPointKernel.lean:39:30: `MeasureTheory.Measure.add_apply` has been deprecated: Use `add_apply` instead
 
 Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
@@ -108,7 +139,7 @@ Note: The updated constant is in a different namespace. Dot notation may need to
 
 Hint: Replace the deprecated name:
   M̵e̵a̵s̵u̵r̵e̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
-⚠ [5383/5777] Replayed Feige.Vendor.LeanPool.AugmentedTwoPointKernel
+⚠ [18260/18322] Built Feige.Vendor.LeanPool.AugmentedTwoPointKernel (1.6s)
 warning: Feige/Vendor/LeanPool/AugmentedTwoPointKernel.lean:89:17: `MeasureTheory.Measure.add_apply` has been deprecated: Use `add_apply` instead
 
 Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
@@ -133,7 +164,35 @@ Note: The updated constant is in a different namespace. Dot notation may need to
 
 Hint: Replace the deprecated name:
   M̵e̵a̵s̵u̵r̵e̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
-⚠ [5807/6247] Replayed Feige.Vendor.LeanPool.MeanOneAugmentedMixture
+✔ [18264/18322] Built Feige.Vendor.LeanPool.ProductTwoPointKernel (1.9s)
+✔ [18266/18322] Built Feige.Bernoulli.Ex (5.3s)
+✔ [18268/18322] Built Feige.Calculus.NoInteriorMin (5.5s)
+⚠ [18269/18322] Built Challenge (5.3s)
+warning: Challenge.lean:58:8: declaration uses `sorry`
+warning: Challenge.lean:69:8: declaration uses `sorry`
+warning: Challenge.lean:90:8: declaration uses `sorry`
+warning: Challenge.lean:100:8: declaration uses `sorry`
+warning: Challenge.lean:117:8: declaration uses `sorry`
+warning: Challenge.lean:143:8: declaration uses `sorry`
+warning: Challenge.lean:149:8: declaration uses `sorry`
+warning: Challenge.lean:166:8: declaration uses `sorry`
+⚠ [18270/18322] Built Feige.Bernoulli.Step (6.4s)
+warning: Feige/Bernoulli/Step.lean:42:20: Variable name `hZ1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hZ1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Feige/Bernoulli/Step.lean:42:66: Variable name `hp1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [18271/18322] Built Feige.Vendor.LeanPool.AugmentedParameterization (1.6s)
+✔ [18272/18322] Built Feige.Vendor.LeanPool.RecursiveLatentProbability (1.4s)
+✔ [18274/18322] Built Feige.Vendor.LeanPool.ConditionalProductKernel (1.2s)
+⚠ [18281/18322] Built Feige.Vendor.LeanPool.MeanOneAugmentedMixture (1.3s)
 warning: Feige/Vendor/LeanPool/MeanOneAugmentedMixture.lean:48:32: `if_pos` has been deprecated: Use `ite_eq_left` instead
 
 Hint: Replace the deprecated name:
@@ -150,164 +209,7 @@ warning: Feige/Vendor/LeanPool/MeanOneAugmentedMixture.lean:65:32: `if_neg` has 
 
 Hint: Replace the deprecated name:
   i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-⚠ [5813/6247] Replayed Feige.Vendor.LeanPool.AugmentedLatentSupport
-warning: Feige/Vendor/LeanPool/AugmentedLatentSupport.lean:38:8: `Set.setOf_and` has been deprecated: Use `Set.ofPred_and` instead
-
-Hint: Replace the deprecated name:
-  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵a̵n̵d̵o̲f̲P̲r̲e̲d̲_̲a̲n̲d̲
-warning: Feige/Vendor/LeanPool/AugmentedLatentSupport.lean:88:10: `Set.setOf_and` has been deprecated: Use `Set.ofPred_and` instead
-
-Hint: Replace the deprecated name:
-  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵a̵n̵d̵o̲f̲P̲r̲e̲d̲_̲a̲n̲d̲
-warning: Feige/Vendor/LeanPool/AugmentedLatentSupport.lean:109:32: `if_pos` has been deprecated: Use `ite_eq_left` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-warning: Feige/Vendor/LeanPool/AugmentedLatentSupport.lean:112:32: `if_neg` has been deprecated: Use `ite_eq_right` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-⚠ [18284/18322] Replayed Feige.Bernoulli.ZM
-warning: Feige/Bernoulli/ZM.lean:57:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-warning: Feige/Bernoulli/ZM.lean:57:30: `if_pos` has been deprecated: Use `ite_eq_left` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-warning: Feige/Bernoulli/ZM.lean:58:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-warning: Feige/Bernoulli/ZM.lean:58:30: `if_neg` has been deprecated: Use `ite_eq_right` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-warning: Feige/Bernoulli/ZM.lean:71:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-warning: Feige/Bernoulli/ZM.lean:71:30: `if_pos` has been deprecated: Use `ite_eq_left` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-warning: Feige/Bernoulli/ZM.lean:71:40: `if_pos` has been deprecated: Use `ite_eq_left` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-warning: Feige/Bernoulli/ZM.lean:72:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-warning: Feige/Bernoulli/ZM.lean:72:30: `if_neg` has been deprecated: Use `ite_eq_right` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-warning: Feige/Bernoulli/ZM.lean:72:40: `if_neg` has been deprecated: Use `ite_eq_right` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-warning: Feige/Bernoulli/ZM.lean:105:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-warning: Feige/Bernoulli/ZM.lean:105:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-warning: Feige/Bernoulli/ZM.lean:106:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-⚠ [18286/18322] Replayed Feige.Bernoulli.Moments
-warning: Feige/Bernoulli/Moments.lean:29:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-warning: Feige/Bernoulli/Moments.lean:35:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-warning: Feige/Bernoulli/Moments.lean:37:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-warning: Feige/Bernoulli/Moments.lean:37:30: `if_pos` has been deprecated: Use `ite_eq_left` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-warning: Feige/Bernoulli/Moments.lean:38:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-warning: Feige/Bernoulli/Moments.lean:38:30: `if_neg` has been deprecated: Use `ite_eq_right` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-warning: Feige/Bernoulli/Moments.lean:47:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-warning: Feige/Bernoulli/Moments.lean:54:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-warning: Feige/Bernoulli/Moments.lean:56:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-warning: Feige/Bernoulli/Moments.lean:56:30: `if_pos` has been deprecated: Use `ite_eq_left` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-warning: Feige/Bernoulli/Moments.lean:56:40: `if_pos` has been deprecated: Use `ite_eq_left` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-warning: Feige/Bernoulli/Moments.lean:57:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-warning: Feige/Bernoulli/Moments.lean:57:30: `if_neg` has been deprecated: Use `ite_eq_right` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-warning: Feige/Bernoulli/Moments.lean:57:40: `if_neg` has been deprecated: Use `ite_eq_right` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-⚠ [18288/18322] Replayed Feige.Bernoulli.Step
-warning: Feige/Bernoulli/Step.lean:42:20: Variable name `hZ1` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _hZ1
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-warning: Feige/Bernoulli/Step.lean:42:66: Variable name `hp1` is not explicitly referenced.
-
-Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
-  [apply] _hp1
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-⚠ [18294/18322] Replayed Feige.Bernoulli.TwoPointBound
-warning: Feige/Bernoulli/TwoPointBound.lean:62:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-warning: Feige/Bernoulli/TwoPointBound.lean:62:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-warning: Feige/Bernoulli/TwoPointBound.lean:63:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-warning: Feige/Bernoulli/TwoPointBound.lean:63:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
-
-Hint: Replace the deprecated name:
-  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-⚠ [18296/18322] Replayed Feige.Bridge.PiDirac
+⚠ [18283/18322] Built Feige.Bridge.PiDirac (4.6s)
 warning: Feige/Bridge/PiDirac.lean:39:20: `MeasureTheory.Measure.add_apply` has been deprecated: Use `add_apply` instead
 
 Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
@@ -400,7 +302,163 @@ Note: The updated constant is in a different namespace. Dot notation may need to
 
 Hint: Replace the deprecated name:
   M̵e̵a̵s̵u̵r̵e̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
-⚠ [18298/18322] Replayed Feige.Bridge.MeanOne
+⚠ [18285/18322] Built Feige.Bernoulli.ZM (4.8s)
+warning: Feige/Bernoulli/ZM.lean:57:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Feige/Bernoulli/ZM.lean:57:30: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Feige/Bernoulli/ZM.lean:58:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Feige/Bernoulli/ZM.lean:58:30: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Feige/Bernoulli/ZM.lean:71:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Feige/Bernoulli/ZM.lean:71:30: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Feige/Bernoulli/ZM.lean:71:40: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Feige/Bernoulli/ZM.lean:72:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Feige/Bernoulli/ZM.lean:72:30: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Feige/Bernoulli/ZM.lean:72:40: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Feige/Bernoulli/ZM.lean:105:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Feige/Bernoulli/ZM.lean:105:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Feige/Bernoulli/ZM.lean:106:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18287/18322] Built Feige.Vendor.LeanPool.AugmentedLatentSupport (2.6s)
+warning: Feige/Vendor/LeanPool/AugmentedLatentSupport.lean:38:8: `Set.setOf_and` has been deprecated: Use `Set.ofPred_and` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵a̵n̵d̵o̲f̲P̲r̲e̲d̲_̲a̲n̲d̲
+warning: Feige/Vendor/LeanPool/AugmentedLatentSupport.lean:88:10: `Set.setOf_and` has been deprecated: Use `Set.ofPred_and` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵a̵n̵d̵o̲f̲P̲r̲e̲d̲_̲a̲n̲d̲
+warning: Feige/Vendor/LeanPool/AugmentedLatentSupport.lean:109:32: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Feige/Vendor/LeanPool/AugmentedLatentSupport.lean:112:32: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [18289/18322] Built Feige.Calculus.Prop51 (7.0s)
+✔ [18291/18322] Built Feige.Vendor (1.8s)
+⚠ [18293/18322] Built Feige.Bernoulli.Moments (4.3s)
+warning: Feige/Bernoulli/Moments.lean:29:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Feige/Bernoulli/Moments.lean:35:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Feige/Bernoulli/Moments.lean:37:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Feige/Bernoulli/Moments.lean:37:30: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Feige/Bernoulli/Moments.lean:38:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Feige/Bernoulli/Moments.lean:38:30: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Feige/Bernoulli/Moments.lean:47:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Feige/Bernoulli/Moments.lean:54:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Feige/Bernoulli/Moments.lean:56:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Feige/Bernoulli/Moments.lean:56:30: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Feige/Bernoulli/Moments.lean:56:40: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Feige/Bernoulli/Moments.lean:57:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Feige/Bernoulli/Moments.lean:57:30: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Feige/Bernoulli/Moments.lean:57:40: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [18295/18322] Built Feige.Calculus.HDelta (9.3s)
+✔ [18297/18322] Built Feige.Bernoulli.Claim32 (5.1s)
+✔ [18299/18322] Built Feige.Bernoulli.Thm21 (4.7s)
+⚠ [18301/18322] Built Feige.Bernoulli.Thm21General (5.5s)
+warning: Feige/Bernoulli/Thm21General.lean:55:0: automatically included section variable(s) unused in theorem `Samuels.le_sum_of_mem`:
+  [LinearOrder ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18303/18322] Built Feige.Bernoulli.TwoPointBound (3.2s)
+warning: Feige/Bernoulli/TwoPointBound.lean:62:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Feige/Bernoulli/TwoPointBound.lean:62:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Feige/Bernoulli/TwoPointBound.lean:63:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Feige/Bernoulli/TwoPointBound.lean:63:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18305/18322] Built Feige.Bridge.MeanOne (3.1s)
 warning: Feige/Bridge/MeanOne.lean:111:2: Try this: 
   haveI̵
 
@@ -421,7 +479,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [18300/18322] Replayed Feige.Main
+⚠ [18307/18322] Built Feige.Main (4.1s)
 warning: Feige/Main.lean:75:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
 
 Hint: Replace the deprecated name:
@@ -432,25 +490,7 @@ Note: This linter can be disabled with `set_option linter.unreachableTactic fals
 warning: Feige/Main.lean:82:6: Unused tactic linter: `exact aemeasurable_pi_lambda _ haeY` is never executed.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [18302/18322] Replayed Feige.MainUniv
-warning: Feige/MainUniv.lean:64:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
-
-Hint: Replace the deprecated name:
-  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
-warning: Feige/MainUniv.lean:71:6: this tactic is never executed
-
-Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-warning: Feige/MainUniv.lean:71:6: Unused tactic linter: `exact aemeasurable_pi_lambda _ haeY` is never executed.
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [18306/18322] Replayed Feige.Bernoulli.Thm21General
-warning: Feige/Bernoulli/Thm21General.lean:55:0: automatically included section variable(s) unused in theorem `Samuels.le_sum_of_mem`:
-  [LinearOrder ι]
-consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [LinearOrder ι] in theorem ...
-
-Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [18308/18322] Replayed Feige.Samuels.Theorem11
+⚠ [18309/18322] Built Feige.Samuels.Theorem11 (5.3s)
 warning: Feige/Samuels/Theorem11.lean:44:2: Try this: 
   haveI̵
 
@@ -481,7 +521,18 @@ Note: This linter can be disabled with `set_option linter.unreachableTactic fals
 warning: Feige/Samuels/Theorem11.lean:284:6: Unused tactic linter: `exact aemeasurable_pi_lambda _ haeY` is never executed.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [18310/18322] Replayed Feige.Samuels.Sharpness
+⚠ [18311/18322] Built Feige.MainUniv (3.4s)
+warning: Feige/MainUniv.lean:64:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Feige/MainUniv.lean:71:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Feige/MainUniv.lean:71:6: Unused tactic linter: `exact aemeasurable_pi_lambda _ haeY` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18313/18322] Built Feige.Samuels.Sharpness (3.6s)
 warning: Feige/Samuels/Sharpness.lean:117:2: `simp` already closes the goal
 
 Hint: Use `simp` instead of `simpa`:
@@ -532,7 +583,7 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [18312/18322] Replayed Feige.Samuels.FiniteN
+⚠ [18315/18322] Built Feige.Samuels.FiniteN (3.0s)
 warning: Feige/Samuels/FiniteN.lean:57:6: Variable name `k` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
@@ -616,16 +667,8 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-⚠ [18317/18322] Replayed Challenge
-warning: Challenge.lean:57:8: declaration uses `sorry`
-warning: Challenge.lean:68:8: declaration uses `sorry`
-warning: Challenge.lean:89:8: declaration uses `sorry`
-warning: Challenge.lean:99:8: declaration uses `sorry`
-warning: Challenge.lean:114:8: declaration uses `sorry`
-warning: Challenge.lean:140:8: declaration uses `sorry`
-warning: Challenge.lean:146:8: declaration uses `sorry`
-warning: Challenge.lean:163:8: declaration uses `sorry`
-⚠ [18320/18322] Replayed Solution
+✔ [18317/18322] Built Feige (2.8s)
+⚠ [18320/18322] Built Solution (3.7s)
 warning: Solution.lean:116:4: Try this: 
   letI̵
 

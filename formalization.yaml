@@ -80,8 +80,9 @@ related_formalizations:
     The original public Lean development (same author, v1.1.0, Lean v4.36.0, Mathlib fc4f59e, Zenodo
     doi:10.5281/zenodo.24573988), whose own files are not in the module system. This entry copies its Feige/
     tree, adding module headers, public imports and public sections, and one explicit-argument fix in
-    Feige/Calculus/Prop51.lean (marked Port); the proofs are otherwise unchanged. Feige/MainUniv.lean is new:
-    main for Ω in any universe.
+    Feige/Calculus/Prop51.lean (marked Port). That port of the Feige/ tree is otherwise unchanged.
+    Feige/MainUniv.lean is part of that port: main for Ω in any universe. This repository also adds
+    Feige/Samuels/Sharpness.lean and Feige/Samuels/FiniteN.lean.
 - id: https://github.com/LeanPool/lean-pool/tree/9decab6341e6b0fd82bd7f9763a5dd7a9ce8778d/LeanPool/Feige
   relationship: builds-on
   note: >-
@@ -108,11 +109,12 @@ automation:
     - Claude Opus 5.5
     framework: Claude Code
     tool_setup: >-
-      Claude Code agents, directed by the owner, wrote the Lean proofs (vendoring LeanPool's two-point
-      mixture files), this Palomar port and this metadata. The source repository was built with lake build on
-      Lean v4.36.0 / Mathlib fc4f59e (and a single-file version passed the Left to Solve CI on Lean v4.33.1);
-      this entry was built with lake build and checked with lake comparator (Lean kernel, NanoDa, con-ron) on
-      macOS with its bwrap sandbox disabled, since bwrap is Linux-only.
+      Claude Code agents, directed by Ming-Chih Kao, wrote the Lean proofs (vendoring LeanPool's two-point
+      mixture files), Kao's Palomar port and Kao's original metadata. The source repository was built with lake
+      build on Lean v4.36.0 / Mathlib fc4f59e (and a single-file version passed the Left to Solve CI on Lean
+      v4.33.1). Kao's original Palomar entry was built with lake build and checked with lake comparator (Lean
+      kernel, NanoDa, con-ron) on macOS with its bwrap sandbox disabled, since bwrap is Linux-only. That
+      Comparator run belongs to Kao's original two-theorem entry, not to this repository.
     cost:
       wall_time: 'about one day of agent time (26 Nov 2026), plus about 1 h for this Palomar entry'
       spend_usd: subscription-based
@@ -127,21 +129,24 @@ automation:
     framework: Grok Bot
     tool_setup: >-
       Grok Bot extended Ming-Chih Kao's Lean development with the sharpness and attainment proofs, at the
-      request of Marcelo Higasi. The extension was rebuilt independently with lake build on Lean v4.36.0
-      and Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842.
+      request of Marcelo Higasi. On 31 Dec 2026 this repository was rebuilt with lake build on Lean v4.36.0
+      and Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842, using the downloaded Mathlib cache, and
+      lake comparator accepted Solution against Challenge on Linux with the bwrap sandbox on.
     prompting_notes: >-
       Marcelo Higasi asked for the missing sharpness part of the Feige/Samuels formalisation, then asked
       for an independent rebuild and for the verified project to be published in this repository.
   spend_usd: subscription-based
   notes: >-
-    The owner directed the work at the level of goals and policy and did not write Lean or mathematics.
-    The sharpness and attainment extension in this repository was produced later with Grok Bot, at the
-    request of Marcelo Higasi, who published this repository. The preceding automation method describes
-    Ming-Chih Kao's original development. This repository has not been submitted to Palomar.
-    Correctness rests on machine checking (lake build with the standard axioms only; Comparator for this
-    entry). Statement faithfulness rests on the Challenge, which uses only Mathlib vocabulary (iIndepFun,
-    Integrable, 𝔼, ℙ, Finset.inf') and states the bound qᵢ inline, and on separate AI reviews (Astra 6.2,
-    Gemini 4 Neon) of the source repository and of this Challenge.
+    Ming-Chih Kao directed his original development at the level of goals and policy and did not write Lean
+    or mathematics. The sharpness and attainment extension in this repository was produced later with Grok
+    Bot, at the request of Marcelo Higasi, who published this repository. The first automation method
+    describes Ming-Chih Kao's original development. This repository has not been submitted to Palomar.
+    Correctness of this repository rests on machine checking: a clean lake build with the standard axioms
+    only, and lake comparator on Linux with the bwrap sandbox on, which accepted Solution against Challenge.
+    The Comparator result recorded for Kao's original entry is that entry's macOS run without bwrap.
+    Statement faithfulness rests on the Challenge, which uses only Mathlib vocabulary (iIndepFun,
+    Integrable, 𝔼, ℙ, Finset.inf') and states the bound qᵢ inline. The Astra 6.2 and Gemini 4 Neon reviews
+    named below are reviews of Kao's source repository and of Kao's original two-theorem Challenge.
 fidelity:
   divergences: >-
     Integrability of each Xᵢ is an explicit hypothesis (a finite mean is implicit in the sources; in Lean the
@@ -160,16 +165,26 @@ fidelity:
 review:
   status: self-assessed
   reviewers:
-  - Astra 6.2 (OpenAI model, read-only review of the source repository and of this Challenge)
-  - Gemini 4 Neon (Google model, read-only review of the source repository and of this Challenge)
+  - Astra 6.2 (OpenAI model, read-only review of Kao's source repository and of Kao's original two-theorem Challenge)
+  - Gemini 4 Neon (Google model, read-only review of Kao's source repository and of Kao's original two-theorem Challenge)
+  - Gemini (AI review of commit c16e798cac3844efe0ef4391d796ad512df075fd, requested by Marcelo Higasi)
+  - Claude (AI review of commit c16e798cac3844efe0ef4391d796ad512df075fd, requested by Marcelo Higasi)
   notes: >-
-    lake comparator accepted Solution against Challenge locally (Lean kernel, NanoDa and con-ron, without the
-    bwrap sandbox). Two model reviews of the source repository before its release and two of this Challenge
-    checked the statements against Feige 2006 and Ling's Theorem 1.1. Both Challenge reviews returned FIX
-    NEEDED for minor points (Ω : Type fixed universe 0; the docstring should say that the n-uniform bound is
-    stated and how unequal means reduce to equal ones); these were fixed, and both found the index
-    conventions, the bound qᵢ, the events and the junk-value guards faithful. No
-    independent human mathematical review. The owner reviewed and approved this metadata (the account of authorship, AI use and review status) on 27 Nov 2026; that was not a mathematical review.
+    For Ming-Chih Kao's original two-theorem entry, lake comparator accepted Solution against Challenge
+    locally (Lean kernel, NanoDa and con-ron, without the bwrap sandbox). That Comparator result belongs to
+    Kao's original entry. For this repository, lake comparator --config comparator.json accepted Solution
+    against Challenge on Linux with the bwrap sandbox on; the recorded output is verification/comparator.log.
+    Two model reviews of Kao's source repository before its release and two of Kao's original two-theorem
+    Challenge checked the statements against Feige 2006 and Ling's Theorem 1.1. Both of those Challenge
+    reviews returned FIX NEEDED for minor points (Ω : Type fixed universe 0; the docstring should say that
+    the n-uniform bound is stated and how unequal means reduce to equal ones); these were fixed, and both
+    found the index conventions, the bound qᵢ, the events and the junk-value guards faithful. Later, AI
+    reviews of commit c16e798cac3844efe0ef4391d796ad512df075fd by Gemini and by Claude, requested by Marcelo
+    Higasi, both found no mathematical error in the statements. Claude flagged the definition_names setting
+    and the inherited metadata, which this commit fixes. Neither reviewer rebuilt the project. No independent
+    human mathematical review. Ming-Chih Kao reviewed and approved the metadata of his original entry (the
+    account of authorship, AI use and review status) on 27 Nov 2026; that was not a mathematical review, and
+    it is not an approval of the sharpness and attainment extension in this repository.
 alignment:
   namespace: FeigeSamuels
   statements:

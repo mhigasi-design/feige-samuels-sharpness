@@ -1,8 +1,37 @@
 leanchecker replay, 31 Dec 2026, Lean v4.36.0
+command: lake env leanchecker <module>
 Challenge: exit 0
 Solution: exit 0
 Feige.Samuels.Sharpness: exit 0
 Feige.Samuels.FiniteN: exit 0
-Every declaration-bearing module under Feige/: exit 0
-Feige: exit 139 (segmentation fault)
-Feige.Vendor: exit 139 (segmentation fault)
+Feige.Samuels.Theorem11: exit 0
+Feige.Main: exit 0
+Feige.MainUniv: exit 0
+Feige.Bernoulli.Claim32: exit 0
+Feige.Bernoulli.Ex: exit 0
+Feige.Bernoulli.Moments: exit 0
+Feige.Bernoulli.Step: exit 0
+Feige.Bernoulli.Thm21: exit 0
+Feige.Bernoulli.Thm21General: exit 0
+Feige.Bernoulli.TwoPointBound: exit 0
+Feige.Bernoulli.ZM: exit 0
+Feige.Bridge.MeanOne: exit 0
+Feige.Bridge.PiDirac: exit 0
+Feige.Calculus.HDelta: exit 0
+Feige.Calculus.NoInteriorMin: exit 0
+Feige.Calculus.Prop51: exit 0
+Feige.Vendor.LeanPool.AugmentedLatentSupport: exit 0
+Feige.Vendor.LeanPool.AugmentedParameterization: exit 0
+Feige.Vendor.LeanPool.AugmentedTwoPointKernel: exit 0
+Feige.Vendor.LeanPool.BoolHighMeasure: exit 0
+Feige.Vendor.LeanPool.ConditionalProductKernel: exit 0
+Feige.Vendor.LeanPool.KernelAveraging: exit 0
+Feige.Vendor.LeanPool.MarginalLaw: exit 0
+Feige.Vendor.LeanPool.MeanOneAugmentedMixture: exit 0
+Feige.Vendor.LeanPool.MeasurableTwoPointKernel: exit 0
+Feige.Vendor.LeanPool.ProductTwoPointKernel: exit 0
+Feige.Vendor.LeanPool.RecursiveLatentProbability: exit 0
+Feige.Vendor.LeanPool.TwoPointMixture: exit 0
+Feige.Vendor.LeanPool.TwoPointParameters: exit 0
+Feige: exit 139
+Feige.Vendor: exit 139
