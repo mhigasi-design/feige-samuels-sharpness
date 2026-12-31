@@ -133,7 +133,9 @@ automation:
       Grok Bot extended Ming-Chih Kao's Lean development with the sharpness and attainment proofs, at the
       request of Marcelo Higasi. On 31 Dec 2026 this repository was rebuilt with lake build on Lean v4.36.0
       and Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842, using the downloaded Mathlib cache, and
-      lake comparator accepted Solution against Challenge on Linux with the bwrap sandbox on.
+      lake comparator accepted Solution against Challenge on Linux with the bwrap sandbox on. The Palomar
+      template script scripts/verify-comparator.sh then checked the same solution with Lean's kernel, NanoDa
+      and con-ron; all three accepted it.
     prompting_notes: >-
       Marcelo Higasi asked for the missing sharpness part of the Feige/Samuels formalisation, then asked
       for an independent rebuild and for the verified project to be published in this repository.
@@ -145,6 +147,8 @@ automation:
     describes Ming-Chih Kao's original development. This repository has not been submitted to Palomar.
     Correctness of this repository rests on machine checking: a clean lake build with the standard axioms
     only, and lake comparator on Linux with the bwrap sandbox on, which accepted Solution against Challenge.
+    The Palomar template script also ran that check with Lean's kernel, NanoDa and con-ron; all three
+    accepted the solution.
     The Comparator result recorded for Kao's original entry is that entry's macOS run without bwrap.
     Statement faithfulness rests on the Challenge, which uses only Mathlib vocabulary (iIndepFun,
     Integrable, 𝔼, ℙ, Finset.inf') and states the bound qᵢ inline. The Astra 6.2 and Gemini 4 Neon reviews
@@ -176,6 +180,9 @@ review:
     locally (Lean kernel, NanoDa and con-ron, without the bwrap sandbox). That Comparator result belongs to
     Kao's original entry. For this repository, lake comparator --config comparator.json accepted Solution
     against Challenge on Linux with the bwrap sandbox on; the recorded output is verification/comparator.log.
+    The Palomar template script scripts/verify-comparator.sh then checked the solution with Lean's kernel,
+    NanoDa and con-ron on Linux with the bwrap sandbox on; all three accepted it. The recorded output is
+    verification/verify-comparator.log.
     Two model reviews of Kao's source repository before its release and two of Kao's original two-theorem
     Challenge checked the statements against Feige 2006 and Ling's Theorem 1.1. Both of those Challenge
     reviews returned FIX NEEDED for minor points (Ω : Type fixed universe 0; the docstring should say that
