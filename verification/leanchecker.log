@@ -1,0 +1,8 @@
+leanchecker replay, 31 Dec 2026, Lean v4.36.0
+Challenge: exit 0
+Solution: exit 0
+Feige.Samuels.Sharpness: exit 0
+Feige.Samuels.FiniteN: exit 0
+Every declaration-bearing module under Feige/: exit 0
+Feige: exit 139 (segmentation fault)
+Feige.Vendor: exit 139 (segmentation fault)

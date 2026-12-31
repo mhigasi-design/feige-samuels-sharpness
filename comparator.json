@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "FeigeSamuels.feige_general_delta",
+    "FeigeSamuels.samuels_lower",
+    "FeigeSamuels.samuels_sharp",
+    "FeigeSamuels.samuels_qi_attained",
+    "FeigeSamuels.samuels_min_attained",
+    "FeigeSamuels.feige_finite_n_sharp",
+    "FeigeSamuels.feige_finite_n_attained",
+    "FeigeSamuels.feige_dimfree_sInf"
+  ],
+  "definition_names": [
+    "FeigeSamuels.samuelsProbSet",
+    "FeigeSamuels.feigeProbSet",
+    "FeigeSamuels.feigeCSet"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
