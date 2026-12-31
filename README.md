@@ -1,4 +1,4 @@
-# Feige's inequality for every δ > 0, and the lower bound in Samuels' conjecture
+# Feige's inequality for every δ > 0, and Samuels' conjecture, including sharpness
 
 This repository contains the sharpness/attainment extension of the Feige/Samuels development. The underlying development is Ming-Chih Kao's formalisation of Zhi Ling's proof. It is derived from [koolkao/left-to-solve-palomar](https://github.com/koolkao/left-to-solve-palomar) at commit `d14852e`, subdirectory `palomar/feige-general-delta`.
 
@@ -43,6 +43,12 @@ lake comparator --config comparator.json     # needs bwrap (Linux); see the temp
 
 Licence: Apache-2.0 (the repository's root `LICENSE`), with the attributions in its `NOTICE`.
 
-Submit through the [Palomar submission form](https://submit.palomar-registry.org/): the
-`left-to-solve-palomar` repository at a full commit SHA, project path `palomar/feige-general-delta`,
-Comparator path `palomar/feige-general-delta/comparator.json`.
+This repository has not been submitted to Palomar. A submission would use this repository,
+[mhigasi-design/feige-samuels-sharpness](https://github.com/mhigasi-design/feige-samuels-sharpness),
+at a full commit SHA, with the project at the repository root and Comparator path `comparator.json`.
+The underlying entry remains [koolkao/left-to-solve-palomar](https://github.com/koolkao/left-to-solve-palomar)
+at commit `d14852e`, project path `palomar/feige-general-delta`.
+
+The sharpness and attainment proofs were added later, with Grok Bot, on top of Ming-Chih Kao's
+development. Kao remains the author of that underlying formalisation. This later extension has not
+been reviewed by Palomar, and Kao has not been recorded as approving it.
