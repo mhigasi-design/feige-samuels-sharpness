@@ -11,8 +11,8 @@ project:
     infimum min(δ/(1+δ), e⁻¹) over n (feige_dimfree_sInf). The mathematics is Zhi Ling's, On Samuels'
     Conjecture (arXiv:2608.18392). It builds on and includes Ming-Chih Kao's formalisation
     (koolkao/left-to-solve-palomar at d14852e). Kao's work gave the first machine-checked proof of Feige's
-    conjecture in its general-δ form (previous Lean work, LeanPool's Feige/, covers only δ = 1) and of the
-    lower bound in Samuels' conjecture: for independent, nonnegative, integrable X₁, …, Xₙ with E[Xᵢ] ≤ μ
+    conjecture in its general-δ form (previous Lean work, LeanPool's Feige/, covers only δ = 1), and also
+    proved the lower bound in Samuels' conjecture: for independent, nonnegative, integrable X₁, …, Xₙ with E[Xᵢ] ≤ μ
     (μ > 0) and every δ > 0, P(∑ Xᵢ − E[∑ Xᵢ] < δμ) ≥ min(δ/(1+δ), e⁻¹); and, for ordered means
     0 ≤ m₁ ≤ … ≤ mₙ, λ > ∑ mᵢ and independent nonnegative Xᵢ with E[Xᵢ] = mᵢ,
     P(∑ Xᵢ < λ) ≥ minᵢ ∏_{j ≥ i} (1 − mⱼ/(λ − ∑_{k<i} mₖ)). Kao's proofs follow Ling: a two-point mixture
