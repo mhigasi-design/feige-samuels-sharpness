@@ -5,18 +5,20 @@ project:
   name: Feige's inequality for every δ > 0 and Samuels' conjecture, including sharpness and attainment,
     following Ling's proof
   description: >-
-    The first machine-checked proof of Feige's conjecture in its GENERAL-δ form (previous Lean work, LeanPool's
-    Feige/, covers only δ = 1). The mathematics follows Ling's proof (arXiv:2608.18392); the formalization also
-    proves two steps the paper leaves unproved (Claim 3.4 and the minimisation over m in Corollary 1.3).
-    Lean 4 proofs of (1) Feige's conjecture in its general form: for independent, nonnegative, integrable
-    X₁, …, Xₙ with E[Xᵢ] ≤ μ (μ > 0) and every δ > 0, P(∑ Xᵢ − E[∑ Xᵢ] < δμ) ≥ min(δ/(1+δ), e⁻¹); and
-    (2) the lower-bound half of Samuels' conjecture (Ling's Theorem 1.1): for ordered means
+    This repository formalizes the sharpness and attainment of Ling's Theorem 1.1 (samuels_sharp,
+    samuels_qi_attained, samuels_min_attained), the fixed-n Feige constant min(δ/(1+δ), (1 − 1/(n+δ))ⁿ)
+    together with its attainment (feige_finite_n_sharp, feige_finite_n_attained), and the dimension-free
+    infimum min(δ/(1+δ), e⁻¹) over n (feige_dimfree_sInf). The mathematics is Zhi Ling's, On Samuels'
+    Conjecture (arXiv:2608.18392). It builds on and includes Ming-Chih Kao's formalisation
+    (koolkao/left-to-solve-palomar at d14852e). Kao's work gave the first machine-checked proof of Feige's
+    conjecture in its general-δ form (previous Lean work, LeanPool's Feige/, covers only δ = 1) and of the
+    lower bound in Samuels' conjecture: for independent, nonnegative, integrable X₁, …, Xₙ with E[Xᵢ] ≤ μ
+    (μ > 0) and every δ > 0, P(∑ Xᵢ − E[∑ Xᵢ] < δμ) ≥ min(δ/(1+δ), e⁻¹); and, for ordered means
     0 ≤ m₁ ≤ … ≤ mₙ, λ > ∑ mᵢ and independent nonnegative Xᵢ with E[Xᵢ] = mᵢ,
-    P(∑ Xᵢ < λ) ≥ minᵢ ∏_{j ≥ i} (1 − mⱼ/(λ − ∑_{k<i} mₖ)). The proofs follow Z. Ling, On Samuels'
-    Conjecture (arXiv:2608.18392): a two-point mixture decomposition (vendored from LeanPool), Bernoullification
-    and a Bellman-type induction on weighted Bernoulli sums. The sharpness and attainment half of Ling's
-    Theorem 1.1, the finite-n constant of Corollary 1.3, and the dimension-free infimum over n are formalized
-    in Feige/Samuels/Sharpness.lean and Feige/Samuels/FiniteN.lean.
+    P(∑ Xᵢ < λ) ≥ minᵢ ∏_{j ≥ i} (1 − mⱼ/(λ − ∑_{k<i} mₖ)). Kao's proofs follow Ling: a two-point mixture
+    decomposition (vendored from LeanPool), Bernoullification and a Bellman-type induction on weighted
+    Bernoulli sums. Kao's formalisation also proves two steps the paper leaves unproved (Claim 3.4 and the
+    minimisation over m in Corollary 1.3).
   authors:
   - Ming-Chih Kao
   license: Apache-2.0
